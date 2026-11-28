@@ -1,0 +1,9 @@
+err_max: 0.15
+if_debug: 1
+
+# ===== 绕圈任务参数 =====
+circle_center_x: 0.0     # 圆心 x，相对起飞点，单位 m
+circle_center_y: 0.0     # 圆心 y，相对起飞点，单位 m
+circle_radius: 1.5       # 半径，单位 m
+circle_waypoints: 12     # 一圈分成几段（航点个数）
+circle_timel: 30.0
